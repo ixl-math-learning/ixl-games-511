@@ -1,7 +1,7 @@
 const devMode = false;
 // Tippy depends on popper
-const popperUrl = devMode ? "https://unpkg.com/@popperjs/core@2/dist/umd/popper.min.js" : "https://unpkg.com/@popperjs/core@2";
-const tippyUrl = devMode ? "https://unpkg.com/tippy.js@6/dist/tippy-bundle.umd.js" : "https://unpkg.com/tippy.js@6";
+const popperUrl = devMode ? "https://cdn.jsdelivr.net/gh/ixl-math-learning/ixl-mirror-159/m/unpkg/_at_popperjs/core/2/dist/umd/popper.min.js" : "https://cdn.jsdelivr.net/gh/ixl-math-learning/ixl-mirror-159/m/unpkg/_at_popperjs/core/2/";
+const tippyUrl = devMode ? "https://cdn.jsdelivr.net/gh/ixl-math-learning/ixl-mirror-159/m/unpkg/tippy.js/6/dist/tippy-bundle.umd.js" : "https://cdn.jsdelivr.net/gh/ixl-math-learning/ixl-mirror-159/m/unpkg/tippy.js/6/";
 window.addEventListener("load", ()=>{
   let popper = document.createElement("script");
   popper.src = popperUrl;
